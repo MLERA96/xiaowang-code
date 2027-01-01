@@ -1,0 +1,4 @@
+group,beta,fits,converged,edges,radius
+coolant,1.0,1,1,1,0.0
+hydraulics,0.1,0,0,0,0.0
+probe,1.0,8,8,7,0.0
